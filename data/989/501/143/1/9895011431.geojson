@@ -9,6 +9,19 @@
     "geom:bbox":"4.8568,50.92786,4.8568,50.92786",
     "geom:latitude":50.92786,
     "geom:longitude":4.8568,
+    "gn:admin1_code":"VLG",
+    "gn:admin2_code":"VBR",
+    "gn:asciiname":"Heuvel",
+    "gn:country_code":"BE",
+    "gn:dem":26,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":2795793,
+    "gn:latitude":50.92786,
+    "gn:longitude":4.8568,
+    "gn:modification_date":"2016-08-02",
+    "gn:name":"Heuvel",
+    "gn:timezone":"Europe/Brussels",
     "iso:country":"BE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108830337 (Tielt-Winge), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 2795793: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/2795793"
         }
     ],
     "mz:is_current":1,
@@ -59,7 +77,7 @@
         }
     ],
     "wof:id":9895011431,
-    "wof:lastmodified":1795735116,
+    "wof:lastmodified":1795932365,
     "wof:name":"Heuvel",
     "wof:parent_id":1108830337,
     "wof:placetype":"locality",

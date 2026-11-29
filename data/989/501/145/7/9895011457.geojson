@@ -9,7 +9,21 @@
     "geom:bbox":"4.28506,50.80458,4.28506,50.80458",
     "geom:latitude":50.80458,
     "geom:longitude":4.28506,
+    "gn:admin1_code":"VLG",
+    "gn:admin2_code":"VBR",
+    "gn:asciiname":"Negenmanneke",
+    "gn:country_code":"BE",
+    "gn:dem":24,
+    "gn:elevation":26,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12902635,
+    "gn:latitude":50.80458,
+    "gn:longitude":4.28506,
+    "gn:modification_date":"2024-05-28",
+    "gn:name":"Negenmanneke",
     "gn:population":6915,
+    "gn:timezone":"Europe/Brussels",
     "iso:country":"BE",
     "mailwoman:sources":[
         {
@@ -30,6 +44,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108830529 (Sint-Pieters-Leeuw), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12902635: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12902635"
         }
     ],
     "mz:is_current":1,
@@ -60,7 +79,7 @@
         }
     ],
     "wof:id":9895011457,
-    "wof:lastmodified":1795735116,
+    "wof:lastmodified":1795932365,
     "wof:name":"Negenmanneke",
     "wof:parent_id":1108830529,
     "wof:placetype":"locality",

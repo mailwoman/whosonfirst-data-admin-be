@@ -9,6 +9,19 @@
     "geom:bbox":"5.5115,51.14169,5.5115,51.14169",
     "geom:latitude":51.14169,
     "geom:longitude":5.5115,
+    "gn:admin1_code":"VLG",
+    "gn:admin2_code":"VLI",
+    "gn:asciiname":"Laar",
+    "gn:country_code":"BE",
+    "gn:dem":61,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":2793810,
+    "gn:latitude":51.14169,
+    "gn:longitude":5.5115,
+    "gn:modification_date":"2016-08-02",
+    "gn:name":"Laar",
+    "gn:timezone":"Europe/Brussels",
     "iso:country":"BE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108830611 (Peer), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 2793810: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/2793810"
         }
     ],
     "mz:is_current":1,
@@ -59,7 +77,7 @@
         }
     ],
     "wof:id":9895011423,
-    "wof:lastmodified":1795735116,
+    "wof:lastmodified":1795932365,
     "wof:name":"Laar",
     "wof:parent_id":1108830611,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"3.57085,50.64701,3.57085,50.64701",
     "geom:latitude":50.64701,
     "geom:longitude":3.57085,
+    "gn:admin1_code":"WAL",
+    "gn:admin2_code":"WHT",
+    "gn:asciiname":"Montoeul-au-Bois",
+    "gn:country_code":"BE",
+    "gn:dem":47,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12166262,
+    "gn:latitude":50.64701,
+    "gn:longitude":3.57085,
+    "gn:modification_date":"2020-05-23",
+    "gn:name":"Montoeul-au-Bois",
+    "gn:timezone":"Europe/Brussels",
     "iso:country":"BE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102049949 (Ath), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12166262: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12166262"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895011453,
-    "wof:lastmodified":1795735116,
+    "wof:lastmodified":1795932365,
     "wof:name":"Montoeul-au-Bois",
     "wof:parent_id":102049949,
     "wof:placetype":"locality",

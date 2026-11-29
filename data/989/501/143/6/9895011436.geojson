@@ -9,7 +9,20 @@
     "geom:bbox":"4.28295,50.92089,4.28295,50.92089",
     "geom:latitude":50.92089,
     "geom:longitude":4.28295,
+    "gn:admin1_code":"VLG",
+    "gn:admin2_code":"VBR",
+    "gn:asciiname":"Hamme",
+    "gn:country_code":"BE",
+    "gn:dem":52,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":2796639,
+    "gn:latitude":50.92089,
+    "gn:longitude":4.28295,
+    "gn:modification_date":"2020-05-25",
+    "gn:name":"Hamme",
     "gn:population":839,
+    "gn:timezone":"Europe/Brussels",
     "iso:country":"BE",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108830297 (Merchtem), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 2796639: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/2796639"
         }
     ],
     "mz:is_current":1,
@@ -60,7 +78,7 @@
         }
     ],
     "wof:id":9895011436,
-    "wof:lastmodified":1795735116,
+    "wof:lastmodified":1795932365,
     "wof:name":"Hamme",
     "wof:parent_id":1108830297,
     "wof:placetype":"locality",

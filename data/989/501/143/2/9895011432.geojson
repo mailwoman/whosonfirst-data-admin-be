@@ -9,6 +9,19 @@
     "geom:bbox":"4.19733,51.25842,4.19733,51.25842",
     "geom:latitude":51.25842,
     "geom:longitude":4.19733,
+    "gn:admin1_code":"VLG",
+    "gn:admin2_code":"VOV",
+    "gn:asciiname":"Het Fort",
+    "gn:country_code":"BE",
+    "gn:dem":1,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":2795884,
+    "gn:latitude":51.25842,
+    "gn:longitude":4.19733,
+    "gn:modification_date":"2025-02-02",
+    "gn:name":"Het Fort",
+    "gn:timezone":"Europe/Brussels",
     "iso:country":"BE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108830621 (Beveren), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 2795884: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/2795884"
         }
     ],
     "mz:is_current":1,
@@ -59,7 +77,7 @@
         }
     ],
     "wof:id":9895011432,
-    "wof:lastmodified":1795735116,
+    "wof:lastmodified":1795932365,
     "wof:name":"Het Fort",
     "wof:parent_id":1108830621,
     "wof:placetype":"locality",

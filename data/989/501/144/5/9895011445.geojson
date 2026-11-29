@@ -9,6 +9,19 @@
     "geom:bbox":"4.13202,50.66597,4.13202,50.66597",
     "geom:latitude":50.66597,
     "geom:longitude":4.13202,
+    "gn:admin1_code":"WAL",
+    "gn:admin2_code":"WBR",
+    "gn:asciiname":"Rebecq",
+    "gn:country_code":"BE",
+    "gn:dem":55,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":7648247,
+    "gn:latitude":50.66597,
+    "gn:longitude":4.13202,
+    "gn:modification_date":"2017-03-25",
+    "gn:name":"Rebecq",
+    "gn:timezone":"Europe/Brussels",
     "iso:country":"BE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102049945 (Nivelles), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 7648247: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/7648247"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895011445,
-    "wof:lastmodified":1795735116,
+    "wof:lastmodified":1795932365,
     "wof:name":"Rebecq",
     "wof:parent_id":102049945,
     "wof:placetype":"locality",

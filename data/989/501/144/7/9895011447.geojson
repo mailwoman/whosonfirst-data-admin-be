@@ -9,6 +9,19 @@
     "geom:bbox":"3.71467,51.03223,3.71467,51.03223",
     "geom:latitude":51.03223,
     "geom:longitude":3.71467,
+    "gn:admin1_code":"VLG",
+    "gn:admin2_code":"VOV",
+    "gn:asciiname":"Stationsbuurt Zuid",
+    "gn:country_code":"BE",
+    "gn:dem":11,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLA5",
+    "gn:geonameid":11352052,
+    "gn:latitude":51.03223,
+    "gn:longitude":3.71467,
+    "gn:modification_date":"2019-01-03",
+    "gn:name":"Stationsbuurt Zuid",
+    "gn:timezone":"Europe/Brussels",
     "iso:country":"BE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108830083 (Gent), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11352052: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11352052"
         }
     ],
     "mz:is_current":1,
@@ -59,7 +77,7 @@
         }
     ],
     "wof:id":9895011447,
-    "wof:lastmodified":1795735116,
+    "wof:lastmodified":1795932365,
     "wof:name":"Stationsbuurt Zuid",
     "wof:parent_id":1108830083,
     "wof:placetype":"locality",

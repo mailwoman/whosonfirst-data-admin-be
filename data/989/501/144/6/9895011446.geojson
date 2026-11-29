@@ -9,6 +9,19 @@
     "geom:bbox":"4.66769,50.00727,4.66769,50.00727",
     "geom:latitude":50.00727,
     "geom:longitude":4.66769,
+    "gn:admin1_code":"WAL",
+    "gn:admin2_code":"WNA",
+    "gn:asciiname":"Viroinval",
+    "gn:country_code":"BE",
+    "gn:dem":330,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":7910292,
+    "gn:latitude":50.00727,
+    "gn:longitude":4.66769,
+    "gn:modification_date":"2011-07-21",
+    "gn:name":"Viroinval",
+    "gn:timezone":"Europe/Brussels",
     "iso:country":"BE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102049917 (Philippeville), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 7910292: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/7910292"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895011446,
-    "wof:lastmodified":1795735116,
+    "wof:lastmodified":1795932365,
     "wof:name":"Viroinval",
     "wof:parent_id":102049917,
     "wof:placetype":"locality",

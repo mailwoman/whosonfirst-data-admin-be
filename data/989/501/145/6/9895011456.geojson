@@ -9,6 +9,19 @@
     "geom:bbox":"3.0953,51.0271,3.0953,51.0271",
     "geom:latitude":51.0271,
     "geom:longitude":3.0953,
+    "gn:admin1_code":"VLG",
+    "gn:admin2_code":"VWV",
+    "gn:asciiname":"Sint-Henricus",
+    "gn:country_code":"BE",
+    "gn:dem":18,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12750515,
+    "gn:latitude":51.0271,
+    "gn:longitude":3.0953,
+    "gn:modification_date":"2024-04-18",
+    "gn:name":"Sint-Henricus",
+    "gn:timezone":"Europe/Brussels",
     "iso:country":"BE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108830333 (Torhout), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12750515: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12750515"
         }
     ],
     "mz:is_current":1,
@@ -59,7 +77,7 @@
         }
     ],
     "wof:id":9895011456,
-    "wof:lastmodified":1795735116,
+    "wof:lastmodified":1795932365,
     "wof:name":"Sint-Henricus",
     "wof:parent_id":1108830333,
     "wof:placetype":"locality",

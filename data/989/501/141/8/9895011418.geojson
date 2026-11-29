@@ -9,6 +9,19 @@
     "geom:bbox":"4.03318,50.79324,4.03318,50.79324",
     "geom:latitude":50.79324,
     "geom:longitude":4.03318,
+    "gn:admin1_code":"VLG",
+    "gn:admin2_code":"VOV",
+    "gn:asciiname":"Linkebeek",
+    "gn:country_code":"BE",
+    "gn:dem":43,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":2792300,
+    "gn:latitude":50.79324,
+    "gn:longitude":4.03318,
+    "gn:modification_date":"2016-08-02",
+    "gn:name":"Linkebeek",
+    "gn:timezone":"Europe/Brussels",
     "iso:country":"BE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108830403 (Ninove), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 2792300: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/2792300"
         }
     ],
     "mz:is_current":1,
@@ -59,7 +77,7 @@
         }
     ],
     "wof:id":9895011418,
-    "wof:lastmodified":1795735116,
+    "wof:lastmodified":1795932365,
     "wof:name":"Linkebeek",
     "wof:parent_id":1108830403,
     "wof:placetype":"locality",

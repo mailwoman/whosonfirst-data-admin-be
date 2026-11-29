@@ -9,6 +9,19 @@
     "geom:bbox":"5.5804,51.10517,5.5804,51.10517",
     "geom:latitude":51.10517,
     "geom:longitude":5.5804,
+    "gn:admin1_code":"VLG",
+    "gn:admin2_code":"VLI",
+    "gn:asciiname":"Boshoven",
+    "gn:country_code":"BE",
+    "gn:dem":64,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":2801390,
+    "gn:latitude":51.10517,
+    "gn:longitude":5.5804,
+    "gn:modification_date":"2019-01-17",
+    "gn:name":"Boshoven",
+    "gn:timezone":"Europe/Brussels",
     "iso:country":"BE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108830211 (Meeuwen-Gruitrode), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 2801390: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/2801390"
         }
     ],
     "mz:is_current":1,
@@ -59,7 +77,7 @@
         }
     ],
     "wof:id":9895011441,
-    "wof:lastmodified":1795735116,
+    "wof:lastmodified":1795932365,
     "wof:name":"Boshoven",
     "wof:parent_id":1108830211,
     "wof:placetype":"locality",

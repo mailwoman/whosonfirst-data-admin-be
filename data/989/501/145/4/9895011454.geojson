@@ -9,6 +9,19 @@
     "geom:bbox":"5.68203,50.42481,5.68203,50.42481",
     "geom:latitude":50.42481,
     "geom:longitude":5.68203,
+    "gn:admin1_code":"WAL",
+    "gn:admin2_code":"WLG",
+    "gn:asciiname":"Houssonloge",
+    "gn:country_code":"BE",
+    "gn:dem":350,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12382015,
+    "gn:latitude":50.42481,
+    "gn:longitude":5.68203,
+    "gn:modification_date":"2021-11-17",
+    "gn:name":"Houssonloge",
+    "gn:timezone":"Europe/Brussels",
     "iso:country":"BE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102049941 (Li\u00e8ge), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12382015: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12382015"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895011454,
-    "wof:lastmodified":1795735116,
+    "wof:lastmodified":1795932365,
     "wof:name":"Houssonloge",
     "wof:parent_id":102049941,
     "wof:placetype":"locality",
