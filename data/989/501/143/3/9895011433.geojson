@@ -9,6 +9,19 @@
     "geom:bbox":"4.20734,51.06393,4.20734,51.06393",
     "geom:latitude":51.06393,
     "geom:longitude":4.20734,
+    "gn:admin1_code":"VLG",
+    "gn:admin2_code":"VAN",
+    "gn:asciiname":"Heikant",
+    "gn:country_code":"BE",
+    "gn:dem":5,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":2796211,
+    "gn:latitude":51.06393,
+    "gn:longitude":4.20734,
+    "gn:modification_date":"2016-08-02",
+    "gn:name":"Heikant",
+    "gn:timezone":"Europe/Brussels",
     "iso:country":"BE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108830535 (Bornem), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 2796211: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/2796211"
         }
     ],
     "mz:is_current":1,
@@ -59,7 +77,7 @@
         }
     ],
     "wof:id":9895011433,
-    "wof:lastmodified":1795735116,
+    "wof:lastmodified":1795932365,
     "wof:name":"Heikant",
     "wof:parent_id":1108830535,
     "wof:placetype":"locality",

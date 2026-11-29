@@ -9,6 +9,19 @@
     "geom:bbox":"3.97688,51.2244,3.97688,51.2244",
     "geom:latitude":51.2244,
     "geom:longitude":3.97688,
+    "gn:admin1_code":"VLG",
+    "gn:admin2_code":"VOV",
+    "gn:asciiname":"Koewacht",
+    "gn:country_code":"BE",
+    "gn:dem":4,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":2794173,
+    "gn:latitude":51.2244,
+    "gn:longitude":3.97688,
+    "gn:modification_date":"2025-07-31",
+    "gn:name":"Koewacht",
+    "gn:timezone":"Europe/Brussels",
     "iso:country":"BE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108830603 (Moerbeke), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 2794173: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/2794173"
         }
     ],
     "mz:is_current":1,
@@ -59,7 +77,7 @@
         }
     ],
     "wof:id":9895011425,
-    "wof:lastmodified":1795735116,
+    "wof:lastmodified":1795932365,
     "wof:name":"Koewacht",
     "wof:parent_id":1108830603,
     "wof:placetype":"locality",

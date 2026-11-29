@@ -9,6 +9,19 @@
     "geom:bbox":"5.94713,50.62849,5.94713,50.62849",
     "geom:latitude":50.62849,
     "geom:longitude":5.94713,
+    "gn:admin1_code":"WAL",
+    "gn:admin2_code":"WLG",
+    "gn:asciiname":"Honthem",
+    "gn:country_code":"BE",
+    "gn:dem":275,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":2795465,
+    "gn:latitude":50.62849,
+    "gn:longitude":5.94713,
+    "gn:modification_date":"2017-03-25",
+    "gn:name":"Honthem",
+    "gn:timezone":"Europe/Brussels",
     "iso:country":"BE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102049935 (Verviers), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 2795465: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/2795465"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895011428,
-    "wof:lastmodified":1795735116,
+    "wof:lastmodified":1795932365,
     "wof:name":"Honthem",
     "wof:parent_id":102049935,
     "wof:placetype":"locality",

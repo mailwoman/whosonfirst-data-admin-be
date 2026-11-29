@@ -9,6 +9,20 @@
     "geom:bbox":"6.06304,50.51908,6.06304,50.51908",
     "geom:latitude":50.51908,
     "geom:longitude":6.06304,
+    "gn:admin1_code":"WAL",
+    "gn:admin2_code":"WLG",
+    "gn:asciiname":"Baraque Michel",
+    "gn:country_code":"BE",
+    "gn:dem":669,
+    "gn:elevation":674,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":12382186,
+    "gn:latitude":50.51908,
+    "gn:longitude":6.06304,
+    "gn:modification_date":"2021-11-29",
+    "gn:name":"Baraque Michel",
+    "gn:timezone":"Europe/Brussels",
     "iso:country":"BE",
     "mailwoman:sources":[
         {
@@ -29,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 102049935 (Verviers), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12382186: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12382186"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +76,7 @@
         }
     ],
     "wof:id":9895011455,
-    "wof:lastmodified":1795735116,
+    "wof:lastmodified":1795932365,
     "wof:name":"Baraque Michel",
     "wof:parent_id":102049935,
     "wof:placetype":"locality",
