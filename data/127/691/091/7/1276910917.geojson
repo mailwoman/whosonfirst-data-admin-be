@@ -29,6 +29,12 @@
     "lbl:bbox":"4.16442,51.10389,4.20442,51.14389",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8101112965306: \"e28b09f6-636d-42c7-abd4-6200a0380312\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2797088
+        "gn:id":2797088,
+        "ovtr:id":"e28b09f6-636d-42c7-abd4-6200a0380312"
     },
     "wof:country":"BE",
     "wof:geomhash":"b7b79298263504dd90af29f42d1e5521",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1276910917,
-    "wof:lastmodified":1566611309,
+    "wof:lastmodified":1796066469,
     "wof:name":"Groenen Boomgaard",
     "wof:parent_id":1108830387,
     "wof:placetype":"locality",

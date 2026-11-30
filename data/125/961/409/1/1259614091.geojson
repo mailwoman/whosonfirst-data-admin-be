@@ -29,6 +29,12 @@
     "lbl:bbox":"5.10676,50.99594,5.14676,51.03594",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8951671590030: \"292a0bc0-db76-4658-b550-ebef911576bf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2801860
+        "gn:id":2801860,
+        "ovtr:id":"292a0bc0-db76-4658-b550-ebef911576bf"
     },
     "wof:country":"BE",
     "wof:geomhash":"37cbda10a6f7cb75fc03e4c3e04bd1f9",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1259614091,
-    "wof:lastmodified":1566612409,
+    "wof:lastmodified":1796066469,
     "wof:name":"Blankelaar",
     "wof:parent_id":1108830255,
     "wof:placetype":"locality",

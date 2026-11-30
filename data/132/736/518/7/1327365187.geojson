@@ -29,6 +29,12 @@
     "lbl:bbox":"5.68,50.54667,5.72,50.58667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8191583915376: \"6f51b6c4-4185-46bb-954c-5d29417723df\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2797730
+        "gn:id":2797730,
+        "ovtr:id":"6f51b6c4-4185-46bb-954c-5d29417723df"
     },
     "wof:country":"BE",
     "wof:geomhash":"f83448cee84bcf9a10c450bcab97bbfd",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1327365187,
-    "wof:lastmodified":1566610831,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gelivaux",
     "wof:parent_id":102049941,
     "wof:placetype":"locality",

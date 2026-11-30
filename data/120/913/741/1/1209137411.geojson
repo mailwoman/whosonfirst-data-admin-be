@@ -29,6 +29,12 @@
     "lbl:bbox":"5.10535,49.90946,5.14535,49.94946",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8711748737909: \"f60a4982-4e8d-4c02-a745-0a5360627450\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2797965
+        "gn:id":2797965,
+        "ovtr:id":"f60a4982-4e8d-4c02-a745-0a5360627450"
     },
     "wof:country":"BE",
     "wof:geomhash":"8dd7e243597b1ffc8db75353ea7b3074",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1209137411,
-    "wof:lastmodified":1566611368,
+    "wof:lastmodified":1796066469,
     "wof:name":"Frene",
     "wof:parent_id":85632997,
     "wof:placetype":"locality",

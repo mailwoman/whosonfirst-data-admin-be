@@ -47,6 +47,10 @@
             "citation":"GeoNames row 2800954: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/2800954"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8813548052466: \"6dece76c-de95-4bd0-9e8e-2d49274f6359\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -60,7 +64,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2800954
+        "gn:id":2800954,
+        "ovtr:id":"6dece76c-de95-4bd0-9e8e-2d49274f6359"
     },
     "wof:country":"BE",
     "wof:geomhash":"79e36acc4b4406f34cc615dd1ef36fa9",
@@ -75,7 +80,7 @@
         }
     ],
     "wof:id":9895011440,
-    "wof:lastmodified":1795932365,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bronromme",
     "wof:parent_id":102049935,
     "wof:placetype":"locality",

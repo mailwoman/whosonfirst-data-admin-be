@@ -29,6 +29,12 @@
     "lbl:bbox":"6.11691,50.12097,6.15691,50.16097",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8369473808886: \"0f592bf0-a8fb-4796-b9cd-31c2b723dc33\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2789139
+        "gn:id":2789139,
+        "ovtr:id":"0f592bf0-a8fb-4796-b9cd-31c2b723dc33"
     },
     "wof:country":"BE",
     "wof:geomhash":"8874cbc85056ec95f20a340a6e141160",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293620199,
-    "wof:lastmodified":1566611116,
+    "wof:lastmodified":1796066469,
     "wof:name":"Peterskirche",
     "wof:parent_id":102049935,
     "wof:placetype":"locality",

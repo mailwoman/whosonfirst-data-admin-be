@@ -29,6 +29,12 @@
     "lbl:bbox":"3.52191,50.61441,3.56191,50.65441",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8529488550644: \"3ad5fb30-3216-4925-bcc1-6ddb9a7d4c46\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2789025
+        "gn:id":2789025,
+        "ovtr:id":"3ad5fb30-3216-4925-bcc1-6ddb9a7d4c46"
     },
     "wof:country":"BE",
     "wof:geomhash":"4fad40abc2b91254e2c197f179be9ec7",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1225981001,
-    "wof:lastmodified":1566612501,
+    "wof:lastmodified":1796066469,
     "wof:name":"Petrieux",
     "wof:parent_id":102049951,
     "wof:placetype":"locality",

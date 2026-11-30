@@ -29,6 +29,12 @@
     "lbl:bbox":"2.86562,50.87979,2.90562,50.91979",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8345741081145: \"ab193ff0-df57-46fd-b6c1-3cb09e097cfc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2788957
+        "gn:id":2788957,
+        "ovtr:id":"ab193ff0-df57-46fd-b6c1-3cb09e097cfc"
     },
     "wof:country":"BE",
     "wof:geomhash":"b79a9723ac4382d71238474dee0982ca",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1293135109,
-    "wof:lastmodified":1566611159,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pilckem",
     "wof:parent_id":1108830595,
     "wof:placetype":"locality",

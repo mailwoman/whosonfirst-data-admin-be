@@ -29,6 +29,12 @@
     "lbl:bbox":"4.72151,51.25549,4.76151,51.29549",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8584225693575: \"99e285f4-f497-4ae1-8493-6f7e3882641a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2783376
+        "gn:id":2783376,
+        "ovtr:id":"99e285f4-f497-4ae1-8493-6f7e3882641a"
     },
     "wof:country":"BE",
     "wof:geomhash":"d5b609e844a8268266127df096b546b4",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1292934415,
-    "wof:lastmodified":1566611132,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zalfen",
     "wof:parent_id":1108830005,
     "wof:placetype":"locality",

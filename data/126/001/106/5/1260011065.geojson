@@ -29,6 +29,12 @@
     "lbl:bbox":"5.76167,50.45776,5.80167,50.49776",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8402114709225: \"ae61b939-9cbc-42a8-a813-111ac3df336f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2794891
+        "gn:id":2794891,
+        "ovtr:id":"ae61b939-9cbc-42a8-a813-111ac3df336f"
     },
     "wof:country":"BE",
     "wof:geomhash":"b6b7ec0e665eff67d18157211b970843",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1260011065,
-    "wof:lastmodified":1566611474,
+    "wof:lastmodified":1796066469,
     "wof:name":"Johoster",
     "wof:parent_id":102049935,
     "wof:placetype":"locality",

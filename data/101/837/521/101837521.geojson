@@ -15,6 +15,12 @@
     "lbl:longitude":4.937385,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101837521 name=\u30b0\u30c4\u30a7\u30f3\u30db\u30fc\u30d5\u30a7\u30f3 language=jpn privateuse=preferred: \"The katakana reads Gutsenhofen, which is Goetsenhoven, a village within the Tienen municipality, not Tienen.\"",
+            "property":"name:jpn_x_preferred"
+        }
+    ],
     "mps:latitude":50.80931,
     "mps:longitude":4.937385,
     "mz:hierarchy_label":1,
@@ -91,9 +97,6 @@
     ],
     "name:ita_x_preferred":[
         "Tienen"
-    ],
-    "name:jpn_x_preferred":[
-        "\u30b0\u30c4\u30a7\u30f3\u30db\u30fc\u30d5\u30a7\u30f3"
     ],
     "name:kal_x_preferred":[
         "Tienen"
@@ -237,7 +240,7 @@
         }
     ],
     "wof:id":101837521,
-    "wof:lastmodified":1690856645,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tienen",
     "wof:parent_id":1108830017,
     "wof:placetype":"locality",

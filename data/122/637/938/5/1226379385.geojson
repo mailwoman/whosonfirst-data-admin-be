@@ -29,6 +29,12 @@
     "lbl:bbox":"4.27866,51.18629,4.31866,51.22629",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8224962522550: \"0788fe73-52b5-4798-b4e9-8191f5a5e9b5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2788814
+        "gn:id":2788814,
+        "ovtr:id":"0788fe73-52b5-4798-b4e9-8191f5a5e9b5"
     },
     "wof:country":"BE",
     "wof:geomhash":"899c23fe562a0c4cdd92da4e66e90da6",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1226379385,
-    "wof:lastmodified":1566612525,
+    "wof:lastmodified":1796066469,
     "wof:name":"Poignaart",
     "wof:parent_id":1108830621,
     "wof:placetype":"locality",

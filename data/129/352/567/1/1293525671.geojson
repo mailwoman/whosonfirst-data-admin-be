@@ -29,6 +29,12 @@
     "lbl:bbox":"5.66016,50.31281,5.70016,50.35281",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8234143666556: \"74f2eb8f-4446-440b-af05-873e4ea21fc2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2800398
+        "gn:id":2800398,
+        "ovtr:id":"74f2eb8f-4446-440b-af05-873e4ea21fc2"
     },
     "wof:country":"BE",
     "wof:geomhash":"ef393349a87505e3a94a142ec46378a1",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1293525671,
-    "wof:lastmodified":1566611118,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chene al Pierre",
     "wof:parent_id":102049921,
     "wof:placetype":"locality",

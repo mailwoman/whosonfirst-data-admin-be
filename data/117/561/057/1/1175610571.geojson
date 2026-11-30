@@ -15,6 +15,12 @@
     "lbl:longitude":3.611191,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row spr id=1108830167 name=Ronse: \"Ronse belongs to the arrondissement of Oudenaarde, not Ath; localadmin 1108830167 Ronse is at 50.7492,3.6066 beside this point.\"",
+            "property":"wof:parent_id"
+        }
+    ],
     "mps:latitude":50.724735,
     "mps:longitude":3.611191,
     "mz:hierarchy_label":1,
@@ -177,11 +183,12 @@
     "src:population":"geonames",
     "wd:wordcount":1081,
     "wof:belongsto":[
-        85681723,
-        102191581,
         85632997,
-        404227353,
-        102049949
+        85681733,
+        102049963,
+        102191581,
+        404227357,
+        1108830167
     ],
     "wof:breaches":[],
     "wof:concordances":{
@@ -198,18 +205,20 @@
         {
             "continent_id":102191581,
             "country_id":85632997,
-            "county_id":102049949,
-            "macroregion_id":404227353,
-            "region_id":85681723
+            "county_id":102049963,
+            "localadmin_id":1108830167,
+            "locality_id":1175610571,
+            "macroregion_id":404227357,
+            "region_id":85681733
         }
     ],
     "wof:id":1175610571,
     "wof:lang":[
         "dut"
     ],
-    "wof:lastmodified":1690856435,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ronse",
-    "wof:parent_id":102049949,
+    "wof:parent_id":1108830167,
     "wof:placetype":"locality",
     "wof:population":24204,
     "wof:population_rank":7,

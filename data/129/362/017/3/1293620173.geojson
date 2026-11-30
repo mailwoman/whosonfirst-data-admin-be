@@ -29,6 +29,12 @@
     "lbl:bbox":"5.57138,50.30927,5.61138,50.34927",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8779359671999: \"59a9eef6-1178-490a-809c-117584f8a149\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2793630
+        "gn:id":2793630,
+        "ovtr:id":"59a9eef6-1178-490a-809c-117584f8a149"
     },
     "wof:country":"BE",
     "wof:geomhash":"d81df7af1ec9c6503a8d0209a3553cd4",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1293620173,
-    "wof:lastmodified":1566611115,
+    "wof:lastmodified":1796066469,
     "wof:name":"La Forge",
     "wof:parent_id":102049921,
     "wof:placetype":"locality",

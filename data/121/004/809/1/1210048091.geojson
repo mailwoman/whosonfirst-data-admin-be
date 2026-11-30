@@ -29,6 +29,12 @@
     "lbl:bbox":"5.44326,51.17698,5.48326,51.21698",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8982144143728: \"bbdaa68a-4a49-47cd-b96a-abf26245f96d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2794155
+        "gn:id":2794155,
+        "ovtr:id":"bbdaa68a-4a49-47cd-b96a-abf26245f96d"
     },
     "wof:country":"BE",
     "wof:geomhash":"6e0e7b3f39b1912057065bf8d233a056",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1210048091,
-    "wof:lastmodified":1566611432,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kolis Heide",
     "wof:parent_id":1108830205,
     "wof:placetype":"locality",

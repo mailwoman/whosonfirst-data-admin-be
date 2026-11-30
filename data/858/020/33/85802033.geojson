@@ -14,6 +14,12 @@
     "lbl:latitude":50.894463,
     "lbl:longitude":4.483564,
     "lbl:max_zoom":18.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row spr id=1108830453 name=Zaventem: \"Zaventem is an independent Flemish municipality outside the Brussels-Capital Region, and its parent 101913231 is a stray Brussel locality placed in Machelen with the population of Brussels.\"",
+            "property":"wof:parent_id"
+        }
+    ],
     "mps:latitude":50.898738,
     "mps:longitude":4.484177,
     "mz:hierarchy_label":0,
@@ -187,13 +193,12 @@
     "src:population":"geonames",
     "wd:wordcount":2882,
     "wof:belongsto":[
-        102191581,
-        1108830477,
         85632997,
-        404227357,
-        101913231,
+        85681731,
         102049973,
-        85681731
+        102191581,
+        404227357,
+        1108830453
     ],
     "wof:breaches":[],
     "wof:concordances":{
@@ -214,8 +219,7 @@
             "continent_id":102191581,
             "country_id":85632997,
             "county_id":102049973,
-            "localadmin_id":1108830477,
-            "locality_id":101913231,
+            "localadmin_id":1108830453,
             "macroregion_id":404227357,
             "neighbourhood_id":85802033,
             "region_id":85681731
@@ -225,9 +229,9 @@
     "wof:lang":[
         "dut"
     ],
-    "wof:lastmodified":1690856414,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zaventem",
-    "wof:parent_id":101913231,
+    "wof:parent_id":1108830453,
     "wof:placetype":"neighbourhood",
     "wof:population":28188,
     "wof:population_rank":7,

@@ -29,6 +29,12 @@
     "lbl:bbox":"4.26418,50.73409,4.30418,50.77409",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8426141493168: \"3f6b900f-86a0-4db0-a1e4-80914b5fc695\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2786406
+        "gn:id":2786406,
+        "ovtr:id":"3f6b900f-86a0-4db0-a1e4-80914b5fc695"
     },
     "wof:country":"BE",
     "wof:geomhash":"8793e07a880d59f97a8f331b0e8d39f0",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1293328781,
-    "wof:lastmodified":1566611188,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sollemberg",
     "wof:parent_id":1108830253,
     "wof:placetype":"locality",

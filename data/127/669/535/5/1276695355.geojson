@@ -29,6 +29,12 @@
     "lbl:bbox":"4.79691,50.19561,4.83691,50.23561",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8377638159782: \"0ff540c5-0eab-46bb-b3cc-9e648f86ba6d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2795049
+        "gn:id":2795049,
+        "ovtr:id":"0ff540c5-0eab-46bb-b3cc-9e648f86ba6d"
     },
     "wof:country":"BE",
     "wof:geomhash":"bf85d58e8ab52c306658a2f23a0c711b",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1276695355,
-    "wof:lastmodified":1566611252,
+    "wof:lastmodified":1796066469,
     "wof:name":"Insemont",
     "wof:parent_id":102049919,
     "wof:placetype":"locality",

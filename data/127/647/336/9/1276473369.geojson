@@ -29,6 +29,12 @@
     "lbl:bbox":"4.94161,51.28838,4.98161,51.32838",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8201015190958: \"9b11591b-61c9-4c5a-9329-3d2f40b4109a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2786967
+        "gn:id":2786967,
+        "ovtr:id":"9b11591b-61c9-4c5a-9329-3d2f40b4109a"
     },
     "wof:country":"BE",
     "wof:geomhash":"c1c51b6b5fb04af9b7a8ff22f99b04e6",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1276473369,
-    "wof:lastmodified":1566611274,
+    "wof:lastmodified":1796066469,
     "wof:name":"Schorvorst",
     "wof:parent_id":1108830691,
     "wof:placetype":"locality",

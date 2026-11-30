@@ -29,6 +29,12 @@
     "lbl:bbox":"5.93141,50.69342,5.97141,50.73342",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8813977280691: \"1e8259f0-61e9-406b-8584-0e31e2f45b4a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2785803
+        "gn:id":2785803,
+        "ovtr:id":"1e8259f0-61e9-406b-8584-0e31e2f45b4a"
     },
     "wof:country":"BE",
     "wof:geomhash":"8962c8cde3f4b838d15ad21ebb8ce600",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1259714181,
-    "wof:lastmodified":1566612403,
+    "wof:lastmodified":1796066469,
     "wof:name":"Te Berg",
     "wof:parent_id":102049935,
     "wof:placetype":"locality",

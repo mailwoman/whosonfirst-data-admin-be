@@ -29,6 +29,12 @@
     "lbl:bbox":"5.36594,49.87531,5.40594,49.91531",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8033161613625: \"bdeb3d25-1e40-42e3-b903-bc685edad64c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2793457
+        "gn:id":2793457,
+        "ovtr:id":"bdeb3d25-1e40-42e3-b903-bc685edad64c"
     },
     "wof:country":"BE",
     "wof:geomhash":"1684cd5cdd89239612e3c8db706e9afa",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1309740577,
-    "wof:lastmodified":1566612009,
+    "wof:lastmodified":1796066469,
     "wof:name":"La Mouline",
     "wof:parent_id":102049913,
     "wof:placetype":"locality",

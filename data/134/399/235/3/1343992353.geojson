@@ -29,6 +29,12 @@
     "lbl:bbox":"5.14667,49.99667,5.18667,50.03667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8880598704035: \"d070f78b-7cb4-4740-9792-9b9f45e27a01\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2796658
+        "gn:id":2796658,
+        "ovtr:id":"d070f78b-7cb4-4740-9792-9b9f45e27a01"
     },
     "wof:country":"BE",
     "wof:geomhash":"ed2d0dcdd40fbcb889b770bbae96a90f",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1343992353,
-    "wof:lastmodified":1566610970,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hamayde",
     "wof:parent_id":102049913,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"5.96139,50.28528,6.00139,50.32528",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8549214156262: \"066180a1-0784-4bf3-aed5-db01ab04ec14\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2801869
+        "gn:id":2801869,
+        "ovtr:id":"066180a1-0784-4bf3-aed5-db01ab04ec14"
     },
     "wof:country":"BE",
     "wof:geomhash":"d22ec06463fab01a462adcc8b411a7c6",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1277112931,
-    "wof:lastmodified":1566611322,
+    "wof:lastmodified":1796066469,
     "wof:name":"Blanche-Fontaine",
     "wof:parent_id":102049915,
     "wof:placetype":"locality",

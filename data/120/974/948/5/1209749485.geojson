@@ -29,6 +29,12 @@
     "lbl:bbox":"5.51333,49.98,5.55333,50.02",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8748555556860: \"bc2e23b1-6aa3-42a2-8a24-d7be9b68bd34\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2802503
+        "gn:id":2802503,
+        "ovtr:id":"bc2e23b1-6aa3-42a2-8a24-d7be9b68bd34"
     },
     "wof:country":"BE",
     "wof:geomhash":"71d55a4538b5d798eac9ab16788bb48e",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1209749485,
-    "wof:lastmodified":1566611413,
+    "wof:lastmodified":1796066469,
     "wof:name":"Beau Plateau",
     "wof:parent_id":102049915,
     "wof:placetype":"locality",

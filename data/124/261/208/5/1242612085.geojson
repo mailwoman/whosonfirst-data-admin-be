@@ -29,6 +29,12 @@
     "lbl:bbox":"4.14667,50.53,4.18667,50.57",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8100443858192: \"98cc0e19-8281-4fb3-a553-ea9cb7901e03\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2791833
+        "gn:id":2791833,
+        "ovtr:id":"98cc0e19-8281-4fb3-a553-ea9cb7901e03"
     },
     "wof:country":"BE",
     "wof:geomhash":"2ad07ba26ebd02084f0ba2f3421c6697",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1242612085,
-    "wof:lastmodified":1566612301,
+    "wof:lastmodified":1796066469,
     "wof:name":"Malon Fontaine",
     "wof:parent_id":102049943,
     "wof:placetype":"locality",

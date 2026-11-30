@@ -29,6 +29,12 @@
     "lbl:bbox":"5.34667,50.46333,5.38667,50.50333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8770788507444: \"973b51b6-8677-4d5f-bb97-404b2205220e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2785444
+        "gn:id":2785444,
+        "ovtr:id":"973b51b6-8677-4d5f-bb97-404b2205220e"
     },
     "wof:country":"BE",
     "wof:geomhash":"2c364389f88446f8062afac8682a05c9",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1310036971,
-    "wof:lastmodified":1566611748,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tillesse",
     "wof:parent_id":102049925,
     "wof:placetype":"locality",

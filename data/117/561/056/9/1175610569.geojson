@@ -15,6 +15,12 @@
     "lbl:longitude":4.371755,
     "lbl:max_zoom":13.0,
     "lbl:min_zoom":6.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1175610569 name=Capital of Europe language=eng privateuse=colloquial: \"It is a nickname and description, not a name of the city.\"",
+            "property":"name:eng_x_colloquial"
+        }
+    ],
     "mps:latitude":50.843183,
     "mps:longitude":4.371755,
     "mz:hierarchy_label":1,
@@ -151,9 +157,6 @@
     ],
     "name:ell_x_preferred":[
         "\u0392\u03c1\u03c5\u03be\u03ad\u03bb\u03bb\u03b5\u03c2"
-    ],
-    "name:eng_x_colloquial":[
-        "Capital of Europe"
     ],
     "name:eng_x_preferred":[
         "Brussels"
@@ -687,7 +690,7 @@
         }
     ],
     "wof:id":1175610569,
-    "wof:lastmodified":1690856436,
+    "wof:lastmodified":1796066469,
     "wof:megacity":1,
     "wof:name":"Brussels",
     "wof:parent_id":85681713,

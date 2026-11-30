@@ -29,6 +29,12 @@
     "lbl:bbox":"5.4915,50.77836,5.5315,50.81836",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8788012285183: \"85335006-246b-4b86-bb0b-45990330e49d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2794486
+        "gn:id":2794486,
+        "ovtr:id":"85335006-246b-4b86-bb0b-45990330e49d"
     },
     "wof:country":"BE",
     "wof:geomhash":"1097aec1e99df651045fa94df417d4f3",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1259819867,
-    "wof:lastmodified":1566612437,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ketzingen",
     "wof:parent_id":1108830031,
     "wof:placetype":"locality",

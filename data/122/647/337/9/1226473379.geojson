@@ -29,6 +29,12 @@
     "lbl:bbox":"5.56381,50.21323,5.60381,50.25323",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8011170645331: \"5e6bf2ec-b5a0-4914-b3c1-e5ed2f573579\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2793536
+        "gn:id":2793536,
+        "ovtr:id":"5e6bf2ec-b5a0-4914-b3c1-e5ed2f573579"
     },
     "wof:country":"BE",
     "wof:geomhash":"99ba1cb26ed4244dc5d33cbb62c2f387",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1226473379,
-    "wof:lastmodified":1566612503,
+    "wof:lastmodified":1796066469,
     "wof:name":"Laid Prangeleux",
     "wof:parent_id":102049921,
     "wof:placetype":"locality",

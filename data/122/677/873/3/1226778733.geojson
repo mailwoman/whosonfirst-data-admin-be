@@ -29,6 +29,12 @@
     "lbl:bbox":"5.6894,50.4829,5.7294,50.5229",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8614649578225: \"01e987cf-add8-49ec-89e4-bb0d3b0c46b8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2790020
+        "gn:id":2790020,
+        "ovtr:id":"01e987cf-add8-49ec-89e4-bb0d3b0c46b8"
     },
     "wof:country":"BE",
     "wof:geomhash":"5cdf73a27ae01107b4f8e1524f4ff730",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1226778733,
-    "wof:lastmodified":1566612522,
+    "wof:lastmodified":1796066469,
     "wof:name":"Notchamps",
     "wof:parent_id":102049941,
     "wof:placetype":"locality",

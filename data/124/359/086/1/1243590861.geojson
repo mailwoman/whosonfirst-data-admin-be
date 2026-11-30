@@ -29,6 +29,12 @@
     "lbl:bbox":"5.49959,49.69587,5.53959,49.73587",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8322577854592: \"4b258b7c-e6a5-4800-8b5d-321aa3cf1ba1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2789617
+        "gn:id":2789617,
+        "ovtr:id":"4b258b7c-e6a5-4800-8b5d-321aa3cf1ba1"
     },
     "wof:country":"BE",
     "wof:geomhash":"ad191b303d4ff3ec2fef283543663df1",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1243590861,
-    "wof:lastmodified":1566612318,
+    "wof:lastmodified":1796066469,
     "wof:name":"Orsainfaing",
     "wof:parent_id":102049907,
     "wof:placetype":"locality",

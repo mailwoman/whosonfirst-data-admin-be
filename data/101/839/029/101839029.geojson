@@ -14,6 +14,12 @@
     "lbl:longitude":3.957915,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8325314668565: \"1267d39b-786d-4939-9295-4c098cddcdbb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":51.102569,
     "mps:longitude":3.957915,
     "mz:hierarchy_label":1,
@@ -46,6 +52,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gp:id":29374948,
+        "ovtr:id":"1267d39b-786d-4939-9295-4c098cddcdbb",
         "qs_pg:id":9
     },
     "wof:country":"BE",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":101839029,
-    "wof:lastmodified":1566611976,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lammeke",
     "wof:parent_id":1108830451,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"5.72948,50.32801,5.76948,50.36801",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8877526532143: \"cc5e3593-29dc-4046-acd7-541a562076ce\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2799526
+        "gn:id":2799526,
+        "ovtr:id":"cc5e3593-29dc-4046-acd7-541a562076ce"
     },
     "wof:country":"BE",
     "wof:geomhash":"162f175fe75f32bd7ec50cfe5488eabd",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1343888615,
-    "wof:lastmodified":1566611063,
+    "wof:lastmodified":1796066469,
     "wof:name":"Derriere le Thier",
     "wof:parent_id":102049935,
     "wof:placetype":"locality",

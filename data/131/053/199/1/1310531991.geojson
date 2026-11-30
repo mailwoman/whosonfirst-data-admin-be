@@ -29,6 +29,12 @@
     "lbl:bbox":"3.43465,50.70759,3.47465,50.74759",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8302787674518: \"ddaaca75-79fd-40ef-b8ab-4b6b37a7b05b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2802472
+        "gn:id":2802472,
+        "ovtr:id":"ddaaca75-79fd-40ef-b8ab-4b6b37a7b05b"
     },
     "wof:country":"BE",
     "wof:geomhash":"a808cfa5fe4b86eb6b19ede5c3efa564",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1310531991,
-    "wof:lastmodified":1566611722,
+    "wof:lastmodified":1796066469,
     "wof:name":"Becquereau",
     "wof:parent_id":102049951,
     "wof:placetype":"locality",

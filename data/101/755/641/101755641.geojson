@@ -14,6 +14,12 @@
     "lbl:longitude":4.301969,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8022197195265: \"fa127b0f-67c9-4a94-a486-38aadf6dc119\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":51.105562,
     "mps:longitude":4.301969,
     "mz:hierarchy_label":1,
@@ -80,6 +86,7 @@
     "wof:concordances":{
         "gn:id":2783557,
         "gp:id":978966,
+        "ovtr:id":"fa127b0f-67c9-4a94-a486-38aadf6dc119",
         "qs_pg:id":267709
     },
     "wof:country":"BE",
@@ -99,7 +106,7 @@
         }
     ],
     "wof:id":101755641,
-    "wof:lastmodified":1582345546,
+    "wof:lastmodified":1796066469,
     "wof:name":"Wintham",
     "wof:parent_id":1108830535,
     "wof:placetype":"locality",

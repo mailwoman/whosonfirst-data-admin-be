@@ -29,6 +29,12 @@
     "lbl:bbox":"4.92601,51.26939,4.96601,51.30939",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8786386826194: \"3fa2bd17-3e62-4d49-8b2c-99a3272a4b6f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2783241
+        "gn:id":2783241,
+        "ovtr:id":"3fa2bd17-3e62-4d49-8b2c-99a3272a4b6f"
     },
     "wof:country":"BE",
     "wof:geomhash":"d2436581103e23250912be04157404d4",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1259617405,
-    "wof:lastmodified":1566612410,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zeverdonk",
     "wof:parent_id":1108830691,
     "wof:placetype":"locality",

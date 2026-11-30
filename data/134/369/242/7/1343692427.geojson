@@ -29,6 +29,12 @@
     "lbl:bbox":"5.7837,50.26978,5.8237,50.30978",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8808494358587: \"2f39fcb4-4c5d-4322-ae52-50c39cb859a6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -120,7 +126,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2793185
+        "gn:id":2793185,
+        "ovtr:id":"2f39fcb4-4c5d-4322-ae52-50c39cb859a6"
     },
     "wof:country":"BE",
     "wof:geomhash":"54137842df336704f1a48ee5244c1556",
@@ -135,7 +142,7 @@
         }
     ],
     "wof:id":1343692427,
-    "wof:lastmodified":1566611020,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lavaux",
     "wof:parent_id":102049935,
     "wof:placetype":"locality",

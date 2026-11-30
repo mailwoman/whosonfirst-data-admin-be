@@ -18,6 +18,12 @@
     "lbl:longitude":5.31771,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8785323903122: \"67a1ef3b-447c-4e51-b2cd-8c14d2b51c71\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -77,6 +83,7 @@
     "wof:concordances":{
         "gn:id":2793666,
         "gp:id":972814,
+        "ovtr:id":"67a1ef3b-447c-4e51-b2cd-8c14d2b51c71",
         "qs_pg:id":1019714,
         "wd:id":"Q2460846"
     },
@@ -94,7 +101,7 @@
         }
     ],
     "wof:id":1126022293,
-    "wof:lastmodified":1690856700,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lacuisine",
     "wof:parent_id":102049907,
     "wof:placetype":"locality",

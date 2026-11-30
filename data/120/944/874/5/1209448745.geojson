@@ -29,6 +29,12 @@
     "lbl:bbox":"5.26082,51.16501,5.30082,51.20501",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8117608353869: \"0d4480af-b0f7-4fd9-a3c4-bf14b285e7fb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2797741
+        "gn:id":2797741,
+        "ovtr:id":"0d4480af-b0f7-4fd9-a3c4-bf14b285e7fb"
     },
     "wof:country":"BE",
     "wof:geomhash":"9e463a389e486544e93b2115c4fc8275",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209448745,
-    "wof:lastmodified":1566611421,
+    "wof:lastmodified":1796066469,
     "wof:name":"Geldershorsten",
     "wof:parent_id":85632997,
     "wof:placetype":"locality",

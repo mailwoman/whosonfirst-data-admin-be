@@ -29,6 +29,12 @@
     "lbl:bbox":"4.77128,50.41007,4.81128,50.45007",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8361885717830: \"7f3943d5-8c80-409b-a9fb-e998b2eb6ff4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2795045
+        "gn:id":2795045,
+        "ovtr:id":"7f3943d5-8c80-409b-a9fb-e998b2eb6ff4"
     },
     "wof:country":"BE",
     "wof:geomhash":"8ee57c6747802d3f4a9a2437022d3572",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1360316471,
-    "wof:lastmodified":1566611774,
+    "wof:lastmodified":1796066469,
     "wof:name":"Insevaux",
     "wof:parent_id":102049931,
     "wof:placetype":"locality",

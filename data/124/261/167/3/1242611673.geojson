@@ -29,6 +29,12 @@
     "lbl:bbox":"3.94667,51.13,3.98667,51.17",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8146638783913: \"bc4ac865-782f-4476-945e-4cdfcd624fe1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2789789
+        "gn:id":2789789,
+        "ovtr:id":"bc4ac865-782f-4476-945e-4cdfcd624fe1"
     },
     "wof:country":"BE",
     "wof:geomhash":"8b47a38121ae3b9bcd9a8da60e6c05a4",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1242611673,
-    "wof:lastmodified":1566612297,
+    "wof:lastmodified":1796066469,
     "wof:name":"Oosteindeken",
     "wof:parent_id":1108830451,
     "wof:placetype":"locality",
